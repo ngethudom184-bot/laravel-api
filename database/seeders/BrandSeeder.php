@@ -72,7 +72,13 @@ class BrandSeeder extends Seeder
             'image' => 'brand10.jpg',
             'description' => 'Description for Brand 10',
             'status' => true,
-        ]
+        ],
+         [
+            'name' => 'Brand 11',
+            'image' => 'brand11.jpg',
+            'description' => 'Description for Brand 11',
+            'status' => true,
+        ],
         ]
         );
     }
