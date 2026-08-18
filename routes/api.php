@@ -13,5 +13,8 @@ use Illuminate\Support\Facades\Route;
     Route::controller(BrandController::class)->group(function () {
         Route::get('/', 'index')->name('index.get');
         Route::post('/create', 'store')->name('brands.store');
+        Route::get('/{id}', 'show')->name('brands.show');
+        Route::put('/update/{id}', 'update')->name('brands.update');
+        Route::delete('/delete/{id}', 'destroy')->name('brands.destroy');
     });
 ?>
